@@ -1,5 +1,5 @@
 let listaNumeroEscolhido = [];
-let numeroMaximo = 3;
+let numeroMaximo = 10;
 let numeroSecreto = gerarNumero();
 let tentativas = 1;
 mensagemInicial();
@@ -25,7 +25,7 @@ function verificarChute(){
         document.getElementById("reiniciar").removeAttribute('disabled');
     }else {
         if(chute > numeroSecreto) {
-        exibirTextoTela('h1','é menos');
+        exibirTextoTela('h1','é menor');
     }else {
         exibirTextoTela('h1','é mais');    
     }
