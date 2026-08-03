@@ -1,5 +1,5 @@
 let listaNumeroEscolhido = [];
-let numeroMaximo = 10;
+let numeroMaximo = 50;
 let numeroSecreto = gerarNumero();
 let tentativas = 1;
 mensagemInicial();
